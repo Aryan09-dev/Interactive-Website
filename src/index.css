@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Hero animations ── */
+@keyframes float-up-fade {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { text-shadow: 0 0 40px rgba(230,57,70,0.35), 0 0 80px rgba(255,0,127,0.2); }
+  50%       { text-shadow: 0 0 60px rgba(230,57,70,0.55), 0 0 120px rgba(255,0,127,0.35), 0 0 180px rgba(255,175,204,0.2); }
+}
+
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33%       { transform: translateY(-12px) rotate(2deg); }
+  66%       { transform: translateY(-6px) rotate(-1deg); }
+}
+
+/* ── Petal sway ── */
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg) translateX(0); }
+  50%       { transform: rotate(4deg) translateX(8px); }
+}
+
+/* ── Bloom card ── */
+@keyframes bloom-card {
+  from { opacity: 0; transform: scale(0.5) rotate(-6deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+/* ── Unfold letter ── */
+@keyframes unfold {
+  from { opacity: 0; transform: scaleY(0.1) translateY(-20px); }
+  to   { opacity: 1; transform: scaleY(1) translateY(0); }
+}
+
+/* ── Celebrate button pulse ── */
+@keyframes pulse-btn {
+  0%, 100% { box-shadow: 0 8px 32px rgba(230,57,70,0.4), 0 0 0 0 rgba(255,0,127,0); }
+  50%       { box-shadow: 0 12px 40px rgba(230,57,70,0.55), 0 0 0 12px rgba(255,0,127,0.1); }
+}
+
+/* ── Cursor blink ── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ── Fade in ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Bounce slow ── */
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+/* ── Hero section ── */
+.hero-glow {
+  animation: float-up-fade 1.2s ease forwards;
+}
+
+.hero-glow h1 {
+  animation: glow-pulse 3s ease-in-out infinite;
+  display: inline-block;
+}
+
+.hero-glow > * {
+  animation: float-up-fade 1s ease forwards;
+}
+.hero-glow > *:nth-child(1) { animation-delay: 0.1s; opacity: 0; }
+.hero-glow > *:nth-child(2) { animation-delay: 0.35s; opacity: 0; }
+.hero-glow > *:nth-child(3) { animation-delay: 0.6s; opacity: 0; }
+.hero-glow > *:nth-child(4) { animation-delay: 0.85s; opacity: 0; }
+
+/* ── Section fade-up on scroll ── */
+.section-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.section-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Flower buttons ── */
+.flower-btn-wrap {
+  transition: transform 0.3s ease;
+}
+.flower-btn-wrap:hover {
+  transform: translateY(-8px);
+}
+
+/* ── Envelope hover ── */
+.envelope:hover {
+  transform: scale(1.04) rotate(-1deg);
+}
+
+/* ── Celebrate button ── */
+.celebrate-btn:hover {
+  transform: scale(1.07) !important;
+}
+.celebrate-btn:active {
+  transform: scale(0.97) !important;
+}
+
+/* ── Cursor blink ── */
+.cursor-blink {
+  animation: blink 0.9s step-end infinite;
+  color: #E63946;
+  font-style: normal;
+}
+
+/* ── Floating emoji row ── */
+.float-emojis span {
+  display: inline-block;
+  animation: float-gentle 3s ease-in-out infinite;
+}
+.float-emojis span:nth-child(2) { animation-delay: 0.5s; }
+.float-emojis span:nth-child(3) { animation-delay: 1s; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(230,57,70,0.25); border-radius: 3px; }

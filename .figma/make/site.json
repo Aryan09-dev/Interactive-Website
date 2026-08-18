@@ -1,0 +1,10 @@
+{
+  "description": "An interactive romantic website featuring animated floral visuals and heartfelt messages designed to celebrate and express love uniquely.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
