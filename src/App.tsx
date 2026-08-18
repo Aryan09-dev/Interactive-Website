@@ -281,7 +281,7 @@ export default function App() {
         <section className="min-h-screen flex flex-col items-center justify-center text-center px-6 py-24">
           <div className="hero-glow">
             <p style={{ fontFamily: 'Poppins, sans-serif', fontSize: '0.8rem', letterSpacing: '0.35em', textTransform: 'uppercase', color: '#E63946', fontWeight: 600, marginBottom: '1.25rem' }}>
-              ✦ a garden blooming just for ✦
+              ✦ a garden blooming just for you✦
             </p>
             <h1 style={{
               fontFamily: "'Great Vibes', cursive",
